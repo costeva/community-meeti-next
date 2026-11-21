@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+export default function Navigation() {
+    return (
 <nav className="flex justify-center items-center gap-4 mt-5 md:mt-0">
   <Link 
     className="font-bold text-sm" 
@@ -10,3 +12,5 @@ import Link from "next/link";
     href="/auth/create-account"
   >Registrarse</Link>
 </nav>
+    )
+}

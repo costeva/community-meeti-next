@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import Navigation from "./Navigation";
 
 export default function Header() {
   return (
@@ -12,7 +13,7 @@ export default function Header() {
         </div>
       </Link>
     </div>
-    {/* TODO: Navegación Aquí */}
+   <Navigation />
   </div>
 </header>
   )
