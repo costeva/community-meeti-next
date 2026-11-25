@@ -1,5 +1,5 @@
 import Hero from "@/components/ui/Heros";
-import { getMetadataTitle } from "@/src/shared/utils/metadata";
+import { getMetadataTitle } from "@/shared/utils/metadata";
 
 export const metadata = {
   title: getMetadataTitle("Inicio")
