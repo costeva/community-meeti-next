@@ -8,6 +8,7 @@ import Error from "@/shared/components/forms/FormsErrors"
 import { useForm } from "react-hook-form";
 import { SingUpSchema, singUpSchema } from "../schemas/authSchemas";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { signUpAction } from "../actions/auth-actions";
 
 
 
@@ -19,8 +20,8 @@ export default function RegisterForm() {
     });
        
 
-    const onSubmit = (data:SingUpSchema) => {
-        console.log('Form submitted');
+    const onSubmit = async (data:SingUpSchema) => {
+       await signUpAction(data);
 
 
     }
