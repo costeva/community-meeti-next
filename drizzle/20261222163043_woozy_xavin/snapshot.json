@@ -1,18 +1,43 @@
 {
-  "version": "8",
+  "type": "base",
+  "version": "10",
   "dialect": "postgres",
   "id": "15ff2639-c156-48f9-8d5c-9518aa11ef24",
   "prevIds": [
     "00000000-0000-0000-0000-000000000000"
   ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "communities"
+      ],
+      "writes": [
+        "s|tbl|public.communities",
+        "n|tbl|public.communities",
+        "e|tbl|public.communities",
+        "n|rel|public.communities",
+        "n|type|public.communities",
+        "n|rel|public.communities_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    }
+  ],
   "ddl": [
     {
-      "isRlsEnabled": false,
+      "schema": "public",
       "name": "communities",
-      "entityType": "tables",
-      "schema": "public"
+      "isRlsEnabled": false,
+      "entityType": "tables"
     },
     {
+      "schema": "public",
+      "table": "communities",
+      "name": "id",
       "type": "uuid",
       "typeSchema": null,
       "notNull": true,
@@ -20,12 +45,12 @@
       "default": "gen_random_uuid()",
       "generated": null,
       "identity": null,
-      "name": "id",
-      "entityType": "columns",
-      "schema": "public",
-      "table": "communities"
+      "entityType": "columns"
     },
     {
+      "schema": "public",
+      "table": "communities",
+      "name": "name",
       "type": "varchar(255)",
       "typeSchema": null,
       "notNull": true,
@@ -33,21 +58,17 @@
       "default": null,
       "generated": null,
       "identity": null,
-      "name": "name",
-      "entityType": "columns",
-      "schema": "public",
-      "table": "communities"
+      "entityType": "columns"
     },
     {
+      "schema": "public",
+      "table": "communities",
+      "name": "communities_pkey",
       "columns": [
         "id"
       ],
       "nameExplicit": false,
-      "name": "communities_pkey",
-      "schema": "public",
-      "table": "communities",
       "entityType": "pks"
     }
-  ],
-  "renames": []
+  ]
 }
